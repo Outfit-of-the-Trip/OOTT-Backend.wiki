@@ -213,7 +213,7 @@ POST /friends/info
 
 |Request|Response|Description|
 |-----|----|----|
-|{<br>&nbsp;&nbsp;&nbsp;&nbsp; requestUserID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp; responseUserID : `string`,<br>}| {<br>&nbsp;&nbsp;&nbsp;&nbsp;success : `boolean`<br>} | 해당 API 요청 시 backend에서 친구 요청 or 친구 수락 대기 구분하여 로직 실행 |
+|{<br>&nbsp;&nbsp;&nbsp;&nbsp; requestUserID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp; responseUserID : `string`,<br>}| {<br>&nbsp;&nbsp;&nbsp;&nbsp;success : `boolean`<br>} |backend에서 친구 요청 or 친구 수락 대기 구분하여 로직 실행 |
 </details>
 
 <details>
