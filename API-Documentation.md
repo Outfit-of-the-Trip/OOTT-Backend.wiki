@@ -121,7 +121,7 @@ POST /users/info
 
 |Request|Response|Description|
 |-----|----|----|
-|{<br>   &nbsp;&nbsp;&nbsp;&nbsp;userID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;gender : `string`,<br> &nbsp;&nbsp;&nbsp;&nbsp;age : `int`,<br>&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>}| 로그인 후 Mypage에서 키워드 선택 시 설정|
+|{<br>   &nbsp;&nbsp;&nbsp;&nbsp;userID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;gender : `string`,<br> &nbsp;&nbsp;&nbsp;&nbsp;age : `int`,<br>&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>}|  {<br>&nbsp;&nbsp;&nbsp;&nbsp;success : `boolean`<br>}|로그인 후 Mypage에서 키워드 선택 시 설정|
 </details>
 
 <details>
