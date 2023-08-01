@@ -152,7 +152,7 @@ GET /friends/find_by_userid
 
 |Request|Response|Description|
 |-----|----|----|
-|{<br>&nbsp;&nbsp;&nbsp;&nbsp; userID : `string`<br>}| {<br> &nbsp;&nbsp;&nbsp;&nbsp;Friedns : `json` <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FriendID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>} | 나의 친구 목록 가져오기  |
+|{<br>&nbsp;&nbsp;&nbsp;&nbsp; userID : `string`<br>}| {<br> &nbsp;&nbsp;&nbsp;&nbsp;Friends : `json` <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FriendID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>} | 나의 친구 목록 가져오기  |
 </details>
 
 <br>
@@ -168,7 +168,7 @@ GET /friends/request
 
 |Request|Response|Description|
 |-----|----|----|
-|{<br>&nbsp;&nbsp;&nbsp;&nbsp; userID : `string`<br>}| {<br> &nbsp;&nbsp;&nbsp;&nbsp;Friedns : `json` <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FriendID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>} | 친구 추가 요청한 사용자 목록 |
+|{<br>&nbsp;&nbsp;&nbsp;&nbsp; userID : `string`<br>}| {<br> &nbsp;&nbsp;&nbsp;&nbsp;Friends : `json` <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FriendID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>} | 친구 추가 요청한 사용자 목록 |
 </details>
 
 <br>
@@ -184,7 +184,7 @@ GET /friends/accept
 
 |Request|Response|Description|
 |-----|----|----|
-|{<br>&nbsp;&nbsp;&nbsp;&nbsp; userID : `string`<br>}| {<br> &nbsp;&nbsp;&nbsp;&nbsp;Friedns : `json` <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FriendID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>} | 친구 추가 요청 받은 사용자 목록  |
+|{<br>&nbsp;&nbsp;&nbsp;&nbsp; userID : `string`<br>}| {<br> &nbsp;&nbsp;&nbsp;&nbsp;Friends : `json` <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FriendID : `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;profileIMG : `string`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>} | 친구 추가 요청 받은 사용자 목록  |
 </details>
 
 <br>
